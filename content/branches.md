@@ -240,6 +240,7 @@ $ git graph
   Here is a graphical representation of what we have created:
 
   ```{figure} img/gitink/git-branch-2.svg
+  :alt: Commit graph showing main at m5, branch experiment with commits e1 and e2 from m5, and HEAD pointing to branch less-salt at commit l1 from m5
   ```
 
   - Now switch to `main`.
@@ -270,6 +271,7 @@ $ git graph
   ```
 
   ```{figure} img/gitink/git-branch-3.svg
+  :alt: Commit graph showing main with HEAD at new commit m6 from m5, alongside branches experiment (e1, e2) and less-salt (l1) from m5
   ```
 
   And for comparison this is how it looks [on GitHub](https://github.com/coderefinery/recipe-before-merge/network).
@@ -330,6 +332,7 @@ $ git merge experiment
 ```
 
 ```{figure} img/gitink/git-merge-1.svg
+:alt: Commit graph showing merge commit m7 on main (HEAD) joining commit m6 and experiment commit e2, with branch less-salt still at l1
 ```
 
 We can verify the result:
@@ -468,6 +471,7 @@ which we will learn to resolve in the next section.
 1. Create a new branch from `main` and switch to it.
 2. Create a couple of commits on the new branch (for instance edit `README.md`):
    ```{figure} img/gitink/git-pre-ff.svg
+   :alt: Commit graph showing main at commit m8 and branch update-readme (HEAD) three linear commits ahead (n1, n2, n3) ready for a fast-forward merge
    ```
 3. Now switch to `main`.
 4. Merge the new branch to `main`.

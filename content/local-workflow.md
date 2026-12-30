@@ -285,9 +285,10 @@ Repeat the same steps as above.
 :::{figure} img/commits/vscode-change-branch.png
 :class: with-border
 :width: 80%
-:alt: VS Code screenshot
+:alt: Screenshot of VS Code showing the branch selector in the bottom status bar and the branch picker menu highlighting main
 
 Switching branch via selector at bottom.
+:::
 ::::
 
 ::::{group-tab} RStudio
@@ -337,9 +338,10 @@ Just like with the command line, when we merge we modify our *current* branch.  
 1. In the selector that comes up, choose the branch you want to merge *from*.  The commits on that branch will be added to the current branch.
 
 :::{figure} img/merging/vscode-merging.png
-:alt: VSCode screenshot as described
+:alt: Screenshot of VS Code showing the current branch in the bottom status bar and the Source Control menu navigated to Branch -> Merge
 :width: 80%
 :class: with-border
+:::
 ::::
 
 ::::{group-tab} RStudio
@@ -373,14 +375,35 @@ commits on GitHub (since we haven't pushed it to GitHub yet - it is only local w
 ::::
 
 ::::{group-tab} VS Code
-This requires an extension.  Opening the VS Code terminal lets you use the command line method.
+Viewing a branch graph natively in VS Code requires an extension, so we use the
+built-in terminal to run the same command as in the **Command line** tab:
 
-:::{figure} img/commits/vscode-open-terminal.png
-:class: with-border
-:width: 80%
-:alt: VS Code screenshot as described
+1. Open the integrated terminal via **View → Terminal**:
 
-View → Terminal will open a terminal at bottom.  This is a normal command line interface and very useful for work.  (Note the git-aware prompt that shows the current branch.  This requires other setup.)
+   :::{figure} img/commits/vscode-open-terminal.png
+   :class: with-border
+   :width: 80%
+   :alt: Screenshot of VS Code showing View -> Terminal selected in the menu bar and the integrated terminal pane open at the bottom
+
+   View → Terminal will open a terminal at bottom.  This is a normal command line interface and very useful for work.  (Note the git-aware prompt that shows the current branch.  This requires other setup.)
+   :::
+
+2. In the VS Code terminal, run:
+   ```console
+   $ git log --graph --oneline --decorate --all
+   ```
+
+   We recommend defining an {term}`alias` in Git so you can visualize the branch
+   structure without typing the full command each time (see also {ref}`aliases`):
+   ```console
+   $ git config --global alias.graph "log --all --graph --decorate --oneline"
+   ```
+   Then you can just type `git graph` from then on.
+
+3. Compare this with the graph on GitHub: Insights tab → Network view (just like
+   we have done before).
+   The result is that we should not be able to see the new branch and the new
+   commits on GitHub (since we haven't pushed it to GitHub yet - it is only local work so far).
 ::::
 
 ::::{group-tab} RStudio
@@ -469,7 +492,7 @@ The branch picker also lists branches on remotes.  If you click on one of them, 
 track it.
 
 :::{figure} img/commits/rstudio-remote-branches.png
-  :alt: Screenshot of RStudio of where to find the commit history
+  :alt: Screenshot of RStudio showing the branch dropdown menu with remote origin branches highlighted
   :width: 100%
   :class: with-border
 :::

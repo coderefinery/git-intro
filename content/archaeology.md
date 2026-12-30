@@ -199,7 +199,7 @@ some error message printed.
   :::{figure} img/archaeology/rstudio-graph-view.png
   :class: with-border
   :width: 80%
-  :alt: RStudio screenshot as described
+  :alt: Screenshot of RStudio showing the Git tab, History icon, and the History window with all branches selected to display the commit graph
   :::
   ::::
 :::::

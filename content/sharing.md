@@ -133,7 +133,7 @@ Choose "Publish to GitHub". In this case I never even clicked on "Initialize Rep
 ```
 
 ```{figure} img/sharing/vscode-publish-to-github2.png
-:alt: Screenshot of VS Code before publishing to GitHub
+:alt: Screenshot of VS Code showing the palette to choose publishing as a private or public GitHub repository
 :width: 100%
 :class: with-border
 
