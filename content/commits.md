@@ -314,9 +314,10 @@ Use the branch selector at the bottom to switch back to the main branch.  Repeat
 :::{figure} img/commits/vscode-change-branch.png
 :class: with-border
 :width: 80%
-:alt: VS Code screenshot
+:alt: Screenshot of VS Code showing the branch selector in the bottom status bar and the branch picker menu highlighting main
 
 Switching branch via selector at bottom.
+:::
 ::::
 
 ::::{group-tab} Command line
@@ -361,14 +362,21 @@ From the sidebar open "Code" then "Repository graph" to see commits and how `mai
 ::::
 
 ::::{group-tab} VS Code
-This requires an extension.  Opening the VS Code terminal lets you use the command line method.
+Viewing a branch graph natively in VS Code requires an extension. Opening the VS Code terminal (**View → Terminal**) lets you run the same command as in the **Command line** tab:
 
 :::{figure} img/commits/vscode-open-terminal.png
 :class: with-border
 :width: 80%
-:alt: VS Code screenshot as described
+:alt: Screenshot of VS Code showing View -> Terminal selected in the menu bar and the integrated terminal pane open at the bottom
 
 View → Terminal will open a terminal at bottom.  This is a normal command line interface and very useful for work.  (Note the git-aware prompt that shows the current branch.  This requires other setup.)
+:::
+
+In the VS Code terminal, run:
+```console
+$ git log --graph --oneline --decorate --all
+```
+(or `$ git graph` if you have defined the `graph` alias).
 ::::
 
 ::::{group-tab} Command line

@@ -367,9 +367,10 @@ Just like with the command line, when we merge we modify our *current* branch.  
 1. In the selector that comes up, choose the branch you want to merge *from*.  The commits on that branch will be added to the current branch.
 
 :::{figure} img/merging/vscode-merging.png
-:alt: VSCode screenshot as described
+:alt: Screenshot of VS Code showing the current branch in the bottom status bar and the Source Control menu navigated to Branch -> Merge
 :width: 80%
 :class: with-border
+:::
 ::::
 
 ::::{group-tab} Command line

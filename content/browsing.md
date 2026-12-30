@@ -89,7 +89,7 @@ or the *CodeRefinery {term}`upstream`* repository.
    :::
 1. Then select your username in the "namespace" dropdown (everything else can be left as-is) and click the "Fork Project" button:
    :::{figure} img/gitlab/fork-dialog-annotated.png
-   :alt: Screenshot on GitLab before clicking on "Fork"
+   :alt: Screenshot on GitLab showing the Fork project dialog with the namespace dropdown and Fork project button highlighted
    :width: 80%
    :class: with-border
    :::
@@ -338,7 +338,7 @@ This can be viewed in the same "History" tab that we just looked at. The branch 
 the commit list, and individual commits can be clicked to see the person who committed and what changes they did.
 
 :::{figure} img/browsing/network_RStudio.png
-:alt: Screenshot of RStudio of where to find the commit history
+:alt: Screenshot of RStudio showing the Git History view with the branching commit graph
 :width: 100%
 :class: with-border
 :::
@@ -549,7 +549,7 @@ Open the file in the main editor window, and navigate to the "Version control" m
 below the main menu bar), then select "Blame "guacamole.md" on GitHub". This will open a GitHub page in your 
 web-browser with the same view as shown in the GitHub tab.
 :::{figure} img/browsing/annotate_RStudio.png
-  :alt: Screenshot of RStudio of where to find the file history
+  :alt: Screenshot of RStudio showing the Git toolbar menu with Blame on GitHub highlighted
   :width: 100%
   :class: with-border
   :::
